@@ -7,18 +7,26 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form class="login" style="width: 400px; height: 500px; margin: auto; border: 2px solid; background-color: rgb(170, 245, 174);">
-        <center>
-            <h1>Log In</h1>
-            <b>Username</b> <input type="text" id="A1">
-            <br>
-            <br>
-            <b>Password</b> <input type="password" id="A2">
-            <br>
-            <br>
-            <button style="background-color: aqua;">Submit</button>
-            <button style="background-color: aqua;">Reset</button>
-        </center>
+    <form class="login">
+        <h2>Login Page</h2>
+        <table>
+            <tr>
+                <th>Username:</th>
+                <td><input type="text" id="A1"></td>
+            </tr>
+            <tr>
+                <th>Password:</th>
+                <td><input type="password" id="A2"></td>
+            </tr>
+            <tr class="form-button">
+                <td>
+                    <button class="submit-button">Submit</button>
+                </td>
+                <td>
+                    <button class="reset-button">Reset</button>
+                </td>
+            </tr>
+        </table>
     </form>
     
 </body>

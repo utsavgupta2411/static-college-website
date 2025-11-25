@@ -1,14 +1,145 @@
-.ragistration-container {
-  width: 400px;
-  height: 500px;
-  margin: auto;
-  border: 2px solid;
-  background-color: rgb(170, 245, 174);
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+  background-color: antiquewhite;
+  height: 20%
+}
+
+.header table {
+  width: 100%;
+}
+
+.header table tr td:first-child {
+  width: 20%;
+  height: 80px;
   text-align: center;
 }
-.submit-button{
-    background-color: aqua;
+
+.header table tr td:last-child {
+  width: 80%;
+  height: 80px;
+  text-align: center;
 }
-.reset-button{
-    background-color: red;
+
+.logo {
+  height: 100px;
+}
+
+
+.top-menu {
+  width: 100%;
+}
+
+.top-menu td {
+  text-align: center;
+  border-right: 1px solid black;
+  height: 25px;
+}
+
+.top-menu td a {
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+}
+
+.top-menu td a:hover {
+  color: red;
+}
+
+.description {
+  margin: 20px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.left-menu {
+  margin: 2%;
+  width: 100%;
+}
+
+.left-menu tr td {
+  padding: 5%;
+}
+.left-menu tr td a {
+  text-decoration: none;
+  color: black;
+}
+
+.login, .registration {
+  text-align: center;
+  width: 400px; 
+  margin: 1% auto; 
+  padding: 2%;
+  border: 2px solid; 
+}
+
+form table {
+  margin: auto;
+  width: 80%;
+}
+
+form table tr {
+  height: 25px;
+}
+
+form table tr th{
+  text-align: left;
+}
+
+.form-button td {
+  height: 70px;
+  text-align: center;
+}
+
+.form-button button{
+  padding: 10px 20px;
+  box-shadow: 5px 5px 0px black;
+}
+
+input {
+  box-sizing: border-box;
+}
+
+.catalogue {
+  width: 100%;
+  margin: auto;
+}
+
+.book-cover{
+  text-align: center;
+}
+.book-details table {
+  margin: auto;
+  text-align: center;;
+}
+.book-price {
+  text-align: center;
+}
+.add-to-cart {
+  text-align: center;
+}
+
+.cart, .catalogue{
+  width: 90%;
+  margin: 2% auto;
+}
+
+#cart-table-body tr td{
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.total{
+  text-align: center;
+  font-weight: bold;
+  margin-right: 5%;
+}
+
+.clear-cart{
+  float: right;
+  text-align: center;
+  margin: 20px;
 }
